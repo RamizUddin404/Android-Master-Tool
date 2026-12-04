@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Android Master Tool banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b26"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff2d55"/>
+      <stop offset="0.5" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff2d55" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ff2d55" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <circle cx="180" cy="60" r="220" fill="url(#orb1)"/>
+  <circle cx="1050" cy="250" r="260" fill="url(#orb2)"/>
+  <circle cx="1020" cy="40" r="140" fill="url(#orb1)" opacity="0.5"/>
+
+  <rect x="60" y="42" width="1080" height="216" rx="24" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+
+  <rect x="96" y="82" width="64" height="64" rx="16" fill="none" stroke="url(#neon)" stroke-width="3"/>
+  <text x="128" y="126" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+  <circle cx="148" cy="96" r="7" fill="#ff2d55"/>
+
+  <text x="184" y="112" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="bold" fill="#ffffff" letter-spacing="1">Android Master Tool</text>
+  <text x="184" y="152" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#c9d1d9">One console to manage your Android device over ADB &amp; Fastboot.</text>
+
+  <rect x="96" y="184" width="150" height="36" rx="18" fill="url(#neon)"/>
+  <text x="171" y="208" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Python 3</text>
+  <rect x="260" y="184" width="150" height="36" rx="18" fill="none" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="335" y="208" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#e6edf3" text-anchor="middle">ADB + Fastboot</text>
+  <rect x="424" y="184" width="150" height="36" rx="18" fill="none" stroke="#ff2d55" stroke-width="1.5"/>
+  <text x="499" y="208" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#e6edf3" text-anchor="middle">Termux Ready</text>
+
+  <text x="1104" y="128" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#8b949e" text-anchor="end">by Ramiz Uddin</text>
+</svg>
